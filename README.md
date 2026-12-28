@@ -74,3 +74,11 @@ Run `~/carts/pi/remote_supervisor.sh` instead of stream_server.py
 directly. It restarts the server if /status goes silent (the OAK
 occasionally drops off USB and wedges DepthAI; the tunnel keeps
 running). Serial port is auto-detected via the by-id symlink.
+
+## Stream source note
+
+Remote video is the OAK-D **left mono camera (grayscale)**: the
+colour video pipeline repeatedly resets the OAK device (proven by
+isolation test: +30 USB disconnects/180 s with colour streaming,
+zero without; mono encoder stable). Depth/VIO safety fusion
+shares the same device, so mono is the safe default.
