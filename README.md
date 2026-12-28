@@ -59,3 +59,11 @@ to edit. In the Blogger editor (HTML view) on the games page, paste
 Put **Cloudflare Access** in front of the tunnel hostname to require
 login for watching/driving. Fully public was the launch choice; the
 lease/duty/safety caps limit damage either way.
+
+## Status
+
+Live since 2026-12-28 at https://nesira.travelingtigercenter.com
+(separate `nesira` tunnel; the pre-existing `tiger-live` /
+`obs-live-stream` tunnels are untouched). Note: USB devices can
+re-enumerate after supply droops (UNO ttyACM0 -> ttyACM1 observed);
+start the server with `NESIRA_SERIAL_PORT=/dev/ttyACM1` if so.
