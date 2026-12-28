@@ -1,0 +1,4 @@
+# Tunnel credentials and account certs must NEVER be committed.
+.cloudflared/
+*.json
+cert.pem

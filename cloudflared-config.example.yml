@@ -1,0 +1,9 @@
+# Copy to ~/.cloudflared/config.yml and fill in the tunnel UUID.
+# NEVER commit the credentials JSON (~/.cloudflared/<uuid>.json).
+tunnel: <TUNNEL-UUID>
+credentials-file: /home/superuser/.cloudflared/<TUNNEL-UUID>.json
+
+ingress:
+  - hostname: nesira.travelingtigercenter.com
+    service: http://localhost:8080
+  - service: http_status:404
