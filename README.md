@@ -67,3 +67,10 @@ Live since 2026-12-28 at https://nesira.travelingtigercenter.com
 `obs-live-stream` tunnels are untouched). Note: USB devices can
 re-enumerate after supply droops (UNO ttyACM0 -> ttyACM1 observed);
 start the server with `NESIRA_SERIAL_PORT=/dev/ttyACM1` if so.
+
+## Supervisor (auto-restart)
+
+Run `~/carts/pi/remote_supervisor.sh` instead of stream_server.py
+directly. It restarts the server if /status goes silent (the OAK
+occasionally drops off USB and wedges DepthAI; the tunnel keeps
+running). Serial port is auto-detected via the by-id symlink.
